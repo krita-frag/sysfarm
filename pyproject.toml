@@ -1,0 +1,17 @@
+[project]
+name = "sysfarm"
+version = "0.1.0"
+description = "SysFarm - Batch task execution tool for Maya and Unreal Engine"
+requires-python = ">=3.8"
+dependencies = [
+    "PyQt5",
+]
+
+[project.optional-dependencies]
+windows = ["pywin32"]
+
+[project.scripts]
+sysfarm = "core.main:run"
+
+[tool.setuptools]
+packages = ["core", "addons"]
